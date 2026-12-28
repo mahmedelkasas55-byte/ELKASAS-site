@@ -1,1 +1,303 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ELKASAS - Think. Create. Evolve.">
+<title>ELKASAS | Think. Create. Evolve.</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080e1b;
+  color: #f1f5fb;
+  line-height: 1.8;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  border-bottom: 1px solid #1c2b42;
+  background: #0a1222;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  direction: ltr;
+}
+
+.mark {
+  color: #58a6ff;
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: -8px;
+  padding-right: 8px;
+}
+
+.logo-name {
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: #c5d0df;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #58a6ff;
+}
+
+.hero {
+  text-align: center;
+  padding: 110px 20px 100px;
+  background: radial-gradient(ellipse at top, #142d50, #080e1b 65%);
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid #315b8b;
+  color: #7dbaff;
+  padding: 6px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 8vw, 76px);
+  letter-spacing: 3px;
+  direction: ltr;
+}
+
+.hero h1 span {
+  color: #58a6ff;
+}
+
+.hero h2 {
+  color: #c5d0df;
+  font-size: 23px;
+  margin: 12px 0;
+}
+
+.hero p {
+  color: #91a2b8;
+  max-width: 600px;
+  margin: 18px auto 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #2878cf;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.btn:hover {
+  background: #4598ef;
+  transform: translateY(-2px);
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.section-desc {
+  text-align: center;
+  color: #91a2b8;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #101b2e;
+  border: 1px solid #203651;
+  border-radius: 13px;
+  padding: 28px;
+  transition: .25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #398de5;
+}
+
+.card .icon {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: #72b5ff;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #9aabc0;
+  font-size: 14px;
+}
+
+.about {
+  background: #0c1525;
+  text-align: center;
+}
+
+.about p {
+  max-width: 700px;
+  margin: auto;
+  color: #a7b5c8;
+}
+
+.contact {
+  text-align: center;
+}
+
+footer {
+  border-top: 1px solid #203047;
+  padding: 25px;
+  text-align: center;
+  color: #8798ae;
+  font-size: 13px;
+}
+
+footer strong {
+  color: #58a6ff;
+}
+
+@media(max-width:650px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 7px;
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 75px 15px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <div class="mark">MK</div>
+    <div class="logo-name">ELKASAS</div>
+  </div>
+
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#services">الخدمات</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">تواصل معنا</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="tag">WELCOME TO ELKASAS</div>
+    <h1>ELKASAS<span>.</span></h1>
+    <h2>فكّر. ابتكر. تطوّر.</h2>
+
+    <p>
+      عالم من التكنولوجيا والأفكار والأدوات الرقمية.
+      اكتشف إمكانيات جديدة وابدأ رحلتك نحو المستقبل.
+    </p>
+
+    <a href="#services" class="btn">اكتشف المنصة</a>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">اكتشف عالم ELKASAS</h2>
+    <p class="section-desc">التكنولوجيا أصبحت أقرب وأسهل.</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="icon">⚡</div>
+        <h3>الأدوات الرقمية</h3>
+        <p>مجموعة من الأدوات التي تساعدك في إنجاز مهامك بسهولة.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🤖</div>
+        <h3>الذكاء الاصطناعي</h3>
+        <p>اكتشف عالم الذكاء الاصطناعي وتطبيقاته المختلفة.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">💻</div>
+        <h3>عالم التكنولوجيا</h3>
+        <p>تعرف على أحدث التقنيات والبرامج والأجهزة.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🚀</div>
+        <h3>المشاريع والابتكار</h3>
+        <p>أفكار ومشاريع رقمية تفتح أبواباً جديدة للإبداع.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title">عن ELKASAS</h2>
+    <p>
+      ELKASAS هي منصة شخصية وتقنية تهدف إلى تقديم تجربة
+      رقمية تجمع بين المعرفة والتكنولوجيا والابتكار.
+      هذه مجرد البداية، والمزيد قادم.
+    </p>
+    <br>
+    <strong>MO. HATEM</strong>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">كن جزءاً من الرحلة</h2>
+    <p class="section-desc">مرحباً بك في عالم ELKASAS.</p>
+    <a href="#home" class="btn">العودة للأعلى</a>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 <strong>ELKASAS</strong> — All Rights Reserved.</p>
+  <p>THINK. CREATE. EVOLVE.</p>
+</footer>
+
+</body>
+</html>
