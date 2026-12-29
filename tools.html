@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELKASAS | Digital Tools</title>
+
+<style>
+:root {
+  --bg: #07111f;
+  --panel: #101e30;
+  --blue: #2589ff;
+  --silver: #c5d4e5;
+  --text: #f2f6fc;
+  --muted: #9aacc1;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+header {
+  padding: 25px 7%;
+  border-bottom: 1px solid #233750;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo {
+  color: var(--silver);
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+a { color: var(--blue); text-decoration: none; }
+.hero {
+  text-align: center;
+  padding: 65px 20px 35px;
+}
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+.hero h1 span { color: var(--blue); }
+.hero p { color: var(--muted); line-height: 1.8; }
+.container { width: 88%; max-width: 1100px; margin: auto; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 20px;
+  padding: 30px 0 65px;
+}
+.tool {
+  background: var(--panel);
+  border: 1px solid #233750;
+  border-radius: 15px;
+  padding: 24px;
+}
+.tool h2 { font-size: 20px; }
+.tool p { color: var(--muted); line-height: 1.7; }
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin: 7px 0;
+  border-radius: 8px;
+  border: 1px solid #304862;
+  background: #091625;
+  color: white;
+  font-size: 15px;
+}
+button {
+  border: 0;
+  border-radius: 8px;
+  background: var(--blue);
+  color: white;
+  padding: 11px 17px;
+  margin-top: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover { opacity: .85; }
+.result {
+  color: #7ebaff;
+  overflow-wrap: anywhere;
+  margin-top: 12px;
+  line-height: 1.7;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: var(--muted);
+  border-top: 1px solid #233750;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ELKASAS</div>
+  <a href="index.html">العودة للصفحة الرئيسية ←</a>
+</header>
+
+<section class="hero">
+  <h1>الأدوات <span>الرقمية</span></h1>
+  <p>أدوات بسيطة ومفيدة تساعدك على إنجاز مهامك بسهولة.</p>
+</section>
+
+<main class="container">
+<div class="grid">
+
+  <section class="tool">
+    <h2>🧮 الآلة الحاسبة</h2>
+    <p>نفّذ العمليات الحسابية الأساسية.</p>
+    <input id="calcInput" placeholder="مثال: 25+15*2">
+    <button onclick="calculate()">احسب</button>
+    <div class="result" id="calcResult"></div>
+  </section>
+
+  <section class="tool">
+    <h2>🔤 عداد الكلمات والحروف</h2>
+    <p>احسب عدد الكلمات والحروف في النص.</p>
+    <textarea id="textInput" rows="4" placeholder="اكتب النص هنا..."></textarea>
+    <button onclick="countText()">احسب</button>
+    <div class="result" id="textResult"></div>
+  </section>
+
+  <section class="tool">
+    <h2>🔄 تحويل الوحدات</h2>
+    <p>حوّل بين المتر والكيلومتر.</p>
+    <input id="unitInput" type="number" placeholder="أدخل القيمة">
+    <select id="unitType">
+      <option value="km">متر إلى كيلومتر</option>
+      <option value="m">كيلومتر إلى متر</option>
+    </select>
+    <button onclick="convertUnit()">حوّل</button>
+    <div class="result" id="unitResult"></div>
+  </section>
+
+  <section class="tool">
+    <h2>🔐 مولّد كلمات مرور</h2>
+    <p>أنشئ كلمة مرور عشوائية للاستخدام في حساباتك.</p>
+    <select id="passLength">
+      <option value="12">12 حرفاً</option>
+      <option value="16">16 حرفاً</option>
+      <option value="20">20 حرفاً</option>
+      <option value="24">24 حرفاً</option>
+    </select>
+    <button onclick="generatePassword()">إنشاء كلمة مرور</button>
+    <div class="result" id="passResult"></div>
+    <button onclick="copyPassword()">نسخ</button>
+  </section>
+
+  <section class="tool">
+    <h2>📅 التاريخ والوقت</h2>
+    <p>اعرض التاريخ والوقت الحاليين على جهازك.</p>
+    <button onclick="showTime()">عرض الوقت</button>
+    <div class="result" id="timeResult"></div>
+  </section>
+
+  <section class="tool">
+    <h2>📏 محوّل درجات الحرارة</h2>
+    <p>حوّل بين Celsius و Fahrenheit.</p>
+    <input id="tempInput" type="number" placeholder="أدخل درجة الحرارة">
+    <select id="tempType">
+      <option value="cf">Celsius إلى Fahrenheit</option>
+      <option value="fc">Fahrenheit إلى Celsius</option>
+    </select>
+    <button onclick="convertTemp()">حوّل</button>
+    <div class="result" id="tempResult"></div>
+  </section>
+
+</div>
+</main>
+
+<footer>
+  ELKASAS — THINK. CREATE. EVOLVE.
+  <br>MO. HATEM
+</footer>
+
+<script>
+function calculate() {
+  const expression = document.getElementById("calcInput").value.trim();
+  const result = document.getElementById("calcResult");
+
+  if (!/^[0-9+\-*/().\s]+$/.test(expression)) {
+    result.textContent = "أدخل عملية حسابية صحيحة.";
+    return;
+  }
+
+  try {
+    const answer = Function('"use strict"; return (' + expression + ')')();
+    result.textContent = Number.isFinite(answer) ? "النتيجة: " + answer : "عملية غير صحيحة.";
+  } catch {
+    result.textContent = "راجع العملية الحسابية.";
+  }
+}
+
+function countText() {
+  const text = document.getElementById("textInput").value;
+  const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+  document.getElementById("textResult").textContent =
+    "الكلمات: " + words + " | الحروف: " + text.length;
+}
+
+function convertUnit() {
+  const value = Number(document.getElementById("unitInput").value);
+  if (document.getElementById("unitInput").value === "") return;
+
+  const type = document.getElementById("unitType").value;
+  const answer = type === "km" ? value / 1000 : value * 1000;
+  document.getElementById("unitResult").textContent = "النتيجة: " + answer;
+}
+
+function generatePassword() {
+  const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%&*";
+  const length = Number(document.getElementById("passLength").value);
+  const random = new Uint32Array(length);
+  crypto.getRandomValues(random);
+
+  let password = "";
+  for (let i = 0; i < length; i++) {
+    password += chars[random[i] % chars.length];
+  }
+  document.getElementById("passResult").textContent = password;
+}
+
+function copyPassword() {
+  const password = document.getElementById("passResult").textContent;
+  if (password) navigator.clipboard.writeText(password);
+}
+
+function showTime() {
+  document.getElementById("timeResult").textContent =
+    new Date().toLocaleString("ar-EG");
+}
+
+function convertTemp() {
+  const input = document.getElementById("tempInput");
+  if (input.value === "") return;
+
+  const value = Number(input.value);
+  const type = document.getElementById("tempType").value;
+  const answer = type === "cf" ? (value * 9 / 5) + 32 : (value - 32) * 5 / 9;
+
+  document.getElementById("tempResult").textContent =
+    "النتيجة: " + answer.toFixed(2);
+}
+</script>
+
+</body>
+</html>
