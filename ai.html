@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELKASAS | AI Tools</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #07111f;
+    color: #f2f6ff;
+    min-height: 100vh;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #1b3554;
+    background: #09182a;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #72baff;
+    letter-spacing: 2px;
+}
+
+header a {
+    color: #dceaff;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 20px 35px;
+}
+
+.tag {
+    color: #72baff;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: 42px;
+    margin: 18px 0;
+}
+
+.hero p {
+    color: #a8b9ce;
+    line-height: 2;
+}
+
+.search {
+    width: min(650px, 90%);
+    margin: 30px auto;
+    display: block;
+    padding: 17px 20px;
+    border: 1px solid #31577e;
+    border-radius: 12px;
+    background: #10243b;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.search:focus {
+    border-color: #65b5ff;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 10px 15px 35px;
+}
+
+.categories button {
+    background: #10243b;
+    color: #cfe4ff;
+    border: 1px solid #29496a;
+    padding: 11px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.categories button.active,
+.categories button:hover {
+    background: #1765a5;
+    color: white;
+}
+
+.grid {
+    width: min(1100px, 90%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    padding-bottom: 70px;
+}
+
+.card {
+    background: linear-gradient(145deg, #10243b, #0b192b);
+    border: 1px solid #1d3c5e;
+    border-radius: 17px;
+    padding: 25px;
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #58aaff;
+}
+
+.icon {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.card h2 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #a9bbd0;
+    line-height: 1.8;
+    min-height: 58px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 20px;
+    background: #1765a5;
+    color: white;
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 9px;
+}
+
+.card a:hover {
+    background: #2788d5;
+}
+
+.empty {
+    display: none;
+    text-align: center;
+    color: #a9bbd0;
+    padding: 30px;
+}
+
+footer {
+    border-top: 1px solid #1b3554;
+    text-align: center;
+    padding: 25px;
+    color: #8299b3;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 31px;
+    }
+
+    header {
+        padding: 18px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ELKASAS</div>
+    <a href="index.html">الصفحة الرئيسية ←</a>
+</header>
+
+<section class="hero">
+    <div class="tag">THINK. CREATE. EVOLVE.</div>
+
+    <h1>عالم الذكاء الاصطناعي</h1>
+
+    <p>
+        اكتشف أدوات الذكاء الاصطناعي وابدأ في الإبداع والتعلم.
+    </p>
+
+    <input
+        class="search"
+        id="search"
+        placeholder="ابحث عن أداة ذكاء اصطناعي..."
+    >
+</section>
+
+<div class="categories">
+    <button class="active" data-cat="all">الكل</button>
+    <button data-cat="chat">محادثة وذكاء</button>
+    <button data-cat="image">الصور والتصميم</button>
+    <button data-cat="work">الإنتاجية</button>
+</div>
+
+<main class="grid" id="grid">
+
+    <div class="card" data-cat="chat">
+        <div class="icon">🤖</div>
+        <h2>ChatGPT</h2>
+        <p>مساعد ذكي للإجابة عن الأسئلة والكتابة والتعلم والأفكار.</p>
+        <a href="https://chatgpt.com/" target="_blank" rel="noopener">افتح الأداة ↗</a>
+    </div>
+
+    <div class="card" data-cat="chat">
+        <div class="icon">✨</div>
+        <h2>Google Gemini</h2>
+        <p>مساعد ذكاء اصطناعي من Google للبحث والتفكير والإبداع.</p>
+        <a href="https://gemini.google.com/" target="_blank" rel="noopener">افتح الأداة ↗</a>
+    </div>
+
+    <div class="card" data-cat="chat">
+        <div class="icon">🧠</div>
+        <h2>Microsoft Copilot</h2>
+        <p>مساعد ذكي يساعدك في الأسئلة والأفكار والمهام المختلفة.</p>
+        <a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">افتح الأداة ↗</a>
+    </div>
+
+    <div class="card" data-cat="image">
+        <div class="icon">🎨</div>
+        <h2>Microsoft Designer</h2>
+        <p>أداة للمساعدة في إنشاء التصاميم والصور باستخدام الذكاء الاصطناعي.</p>
+        <a href="https://designer.microsoft.com/" target="_blank" rel="noopener">افتح الأداة ↗</a>
+    </div>
+
+    <div class="card" data-cat="image">
+        <div class="icon">🖼️</div>
+        <h2>Canva</h2>
+        <p>منصة تصميم تساعدك على إنشاء صور وعروض ومحتوى بصري.</p>
+        <a href="https://www.canva.com/" target="_blank" rel="noopener">افتح الأداة ↗</a>
+    </div>
+
+    <div class="card" data-cat="work">
+        <div class="icon">📚</div>
+        <h2>Perplexity</h2>
+        <p>مساعد للبحث واستكشاف المعلومات مع عرض المصادر.</p>
+        <a href="https://www.perplexity.ai/" target="_blank" rel="noopener">افتح الأداة ↗</a>
+    </div>
+
+</main>
+
+<div class="empty" id="empty">
+    لا توجد أدوات مطابقة للبحث.
+</div>
+
+<footer>
+    <strong>ELKASAS</strong>
+    <p>THINK. CREATE. EVOLVE.</p>
+    <p>© 2026 ELKASAS. All Rights Reserved.</p>
+</footer>
+
+<script>
+const search = document.getElementById("search");
+const cards = [...document.querySelectorAll(".card")];
+const buttons = [...document.querySelectorAll(".categories button")];
+const empty = document.getElementById("empty");
+
+let category = "all";
+
+function filterCards() {
+    const query = search.value.trim().toLowerCase();
+    let shown = 0;
+
+    cards.forEach(card => {
+        const matchesText = card.innerText.toLowerCase().includes(query);
+        const matchesCategory =
+            category === "all" || card.dataset.cat === category;
+
+        const visible = matchesText && matchesCategory;
+
+        card.style.display = visible ? "block" : "none";
+
+        if (visible) shown++;
+    });
+
+    empty.style.display = shown ? "none" : "block";
+}
+
+search.addEventListener("input", filterCards);
+
+buttons.forEach(button => {
+    button.addEventListener("click", () => {
+        buttons.forEach(b => b.classList.remove("active"));
+        button.classList.add("active");
+
+        category = button.dataset.cat;
+        filterCards();
+    });
+});
+</script>
+
+</body>
+</html>
